@@ -48,4 +48,3 @@ It was a memorable learning experience and another important milestone in our en
 
 **Let's continue to Code, Create, Innovate, and Inspire!** 🌟
 
-\#Hackathon2026 #VisitorLogManagementSystem #CProgramming #ProgrammingForProblemSolving #EngineeringStudents #StudentInnovation #Teamwork #ProblemSolving #LearningByDoing #StudentProjects
